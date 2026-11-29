@@ -1,0 +1,122 @@
+---
+title: "From Fatty Liver to Liver Failure: The Long, Quiet Road"
+date: "2026-11-29"
+author: ""
+categories: [MASLD & Liver Disease]
+image: blog_images/cover_masld_spectrum.png
+description: "Fatty liver is not one disease but a staircase of stages, from fat to scarring, cirrhosis and cancer. Knowing which step you are on matters far more than knowing the fat is there."
+format:
+  html:
+    toc: true
+    number-sections: false
+    css: ../styles/blog_styles.css
+---
+
+::: justify-text
+**Hello everyone!**\
+Welcome to my blog 🎉\
+Today, I want to follow fatty liver disease along its whole journey, from a little extra fat in the liver all the way to cirrhosis and cancer, and ask the question every patient deserves an answer to: how does it get from here to there, and who is most at risk?\
+
+*Fatty liver is not one disease but a road with several stops, and most people are never told which stop they are standing at.*\
+
+Picture a familiar scene. Someone in your family has an ultrasound for something else entirely, a stomach ache perhaps, or a routine health check package. The report comes back with one extra line at the bottom: "Grade 1 fatty liver." The doctor glances at it, says it is very common and nothing to worry about, and suggests cutting down on oily food. The report goes into the drawer with all the others.\
+
+Half of that advice is true. Fatty liver is very common, and for many people it will never cause serious harm. But that line on the report answers only one question: is there fat in the liver? It says almost nothing about the question that actually decides what happens next, which is whether the liver is being scarred. In the last two posts, we looked at the name of this disease and at how many people live with it. Today, we follow the road itself.\
+
+**A staircase, not a single step**\
+Doctors often describe MASLD (metabolic dysfunction-associated steatotic liver disease) as a spectrum. I find it more helpful to picture a staircase. Each step down is a more serious stage, the steps are usually spaced years apart, and many people stand on the top step for their whole lives without ever going further. Some walk down slowly. A smaller group seems to rush. And, as we will see towards the end, for much of the staircase it is possible to climb back up.\
+
+There are five steps worth knowing: fat, inflammation, scarring, cirrhosis and cancer. Let us take them one at a time.\
+
+<figure style="width: 90%; max-width: 900px; margin: 2em auto; display: block; text-align: center;">
+  <img src="blog_images/masld_spectrum.png" alt="A staircase of five steps showing the stages of fatty liver disease: fat build-up, inflammation, scarring, cirrhosis and liver cancer, with arrows showing that the early steps can be climbed back up" style="width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,0.12);">
+  <figcaption style="font-size: 0.85em; text-align: center; margin-top: 0.6em; color: #888; font-family: 'Source Sans 3', sans-serif;">
+    The five steps of fatty liver disease. Most people never move beyond the first step, and the early steps can be reversed. The further down the staircase, the harder the climb back.<br>
+    <em>Image created using Google Gemini</em>
+  </figcaption>
+</figure>\
+
+**Step one: fat moves in**\
+The first stage is called steatosis, from the Greek word for fat. A healthy liver stores a little fat, but when more than about 5% of liver cells are carrying fat droplets, and a person has at least one sign of metabolic strain (raised blood sugar, high blood pressure, unhealthy cholesterol levels or a larger waist), the condition is called MASLD (Rinella et al., 2023). This is the stage an ultrasound usually picks up, and it is the stage behind that "Grade 1" line.\
+
+On its own, fat in the liver is not very dangerous. Studies that have biopsied the same people twice, years apart, show that people with fat but no inflammation move down the staircase very slowly, and many never move at all. This is also the most reversible stage. When the metabolic pressure on the liver eases, the fat can leave it.\
+
+**Step two: the fire starts**\
+For some people, the fat does not sit quietly. Overloaded liver cells become stressed, some swell up and die, and the immune system arrives to deal with the damage. This combination of fat, injured liver cells and inflammation is called MASH (metabolic dysfunction-associated steatohepatitis). "Hepatitis" here simply means inflammation of the liver; it has nothing to do with a virus.\
+
+Think of the liver as a warehouse. In step one, it has been overfilled. In MASH, the shelves begin to collapse and the fire brigade turns up. The fire brigade is needed, but hoses and axes cause damage of their own. How these immune cells end up driving injury, rather than only cleaning up, is exactly the question I work on in the lab.\
+
+How many people with MASLD have MASH? The honest answer is that estimates vary a great deal depending on who is studied and how, and I would rather not pretend to a precision the evidence does not have. What is clear is that MASH is the turning point of the whole disease. It cannot be reliably seen on an ultrasound, and routine liver blood tests can be completely normal. It is the subject of my next post, so I will keep this short.\
+
+**Step three: the scars build up**\
+When inflammation keeps coming back, the liver tries to heal itself, just as skin does after a cut. Cells called hepatic stellate cells wake up and lay down collagen, the same tough protein that forms a scar on your skin. This is called fibrosis. A little scarring is a normal part of repair. The trouble is that in MASH the injury never really stops, so the scars keep layering, like patches sewn over patches on a favourite old shirt until the original fabric is hard to find.\
+
+Doctors grade fibrosis on a five-point scale, from F0 (no scarring) to F4 (cirrhosis). So how fast do people move from one grade to the next? The best estimate we have comes from a 2015 analysis that pooled 11 studies of 411 people who had two liver biopsies at least a year apart (Singh et al., 2015). On average, people with fat alone moved down one fibrosis stage roughly every 14 years. People with MASH moved twice as fast, about one stage every seven years. Over the follow-up period, around a third got worse, a little over four in ten stayed the same, and about one in five actually improved.\
+
+Averages, though, hide individuals. In a UK study of 108 people who had two biopsies, on average about six and a half years apart, 42% had more scarring at the second biopsy. Strikingly, people who started with fat alone worsened almost as often as those who started with MASH (McPherson et al., 2015). So a liver with fat but no inflammation today is not a guarantee for tomorrow. We cannot yet reliably tell in advance who will move quickly, which is one reason researchers like me are so interested in what drives the difference.\
+
+**Step four: cirrhosis**\
+At stage F4, scar tissue has spread so widely that it breaks the liver up into small lumps, distorting its structure and making it harder for blood to flow through. This is cirrhosis. In the early part of this stage, called *compensated* cirrhosis, the remaining healthy tissue still copes, and a person can feel entirely well. This is where, as I wrote in my first post, the liver's great strength becomes its disguise.\
+
+Eventually the liver can no longer keep up, and cirrhosis becomes *decompensated*. This is when the visible signs finally appear: yellowing of the eyes and skin (jaundice), fluid swelling the abdomen, vomiting blood from swollen veins in the food pipe, and confusion, as toxins the liver would normally clear begin to reach the brain. At this point, a liver transplant may be the only lasting treatment. Across South Asia, a great many patients meet a liver specialist for the first time at exactly this stage.\
+
+**Step five: liver cancer**\
+The last step is hepatocellular carcinoma, the most common type of cancer that starts in the liver. Most liver cancer grows in a liver that already has cirrhosis, which is why people with cirrhosis are usually offered an ultrasound every six months to catch tumours early.\
+
+MASLD has an uncomfortable twist here. In a study of 354 people, treated at four French university hospitals, with liver cancer linked to MASLD, about a third (35%) had livers that had *not* reached cirrhosis (Vitellius et al., 2024). The risk of cancer for any one person without cirrhosis is low, and I want to be clear about that. But because these people are not in any surveillance programme, their cancers tend to be found by chance, often when the tumour is already large.\
+
+**The one number that predicts the future**\
+So of everything on this staircase, what best predicts how a person will do? Not the amount of fat. Not the liver enzymes on a blood report. Study after study points to the same answer: the stage of fibrosis.\
+
+A 2017 analysis of five cohorts covering around 1,500 people found that the risk of dying from liver disease rose steeply with each stage of fibrosis, roughly multiplying rather than adding up as the stages advanced (Dulai et al., 2017). A larger 2023 analysis of 14 studies and more than 17,000 people found that, over ten years, about 8% of people with no, mild or moderate scarring (F0 to F2) died from any cause, compared with about 42% of those with cirrhosis (Ng et al., 2023).\
+
+There is one more fact that surprises almost everyone. Most people with MASLD who die early do not die of liver disease. The leading cause of death is heart and blood vessel disease. Fatty liver is often a sign that the whole body's metabolism is under strain, which is why a later post in this series is devoted entirely to the heart and liver link.\
+
+This is why the report in the drawer is incomplete. Fat tells you that you are on the staircase. Fibrosis tells you which step you are standing on.\
+
+**Who walks down faster?**\
+The single strongest accelerator is type 2 diabetes. A 2024 analysis of 123 studies covering more than two million people with type 2 diabetes found that about two in three had MASLD (Younossi et al., 2024). In a smaller group of about 2,700 people with type 2 diabetes who had liver biopsies, and who were probably sicker than average, about two in three had MASH and about 15% already had advanced scarring.\
+
+Other features that push people down faster include having several metabolic problems at once and certain inherited gene variants (the best known is called PNPLA3, and it will get proper attention later in the series). Drinking alcohol on top of a liver already under metabolic strain adds to the damage. And being slim is no protection: the number on the weighing machine can be perfectly normal while the liver walks steadily down the stairs. That is the centrepiece of this series, and we will come to it soon.\
+
+For South Asian families, there is one more consideration, and I want to flag clearly that this is my own reasoning rather than the finding of a single study. People of South Asian heritage tend to develop insulin resistance and type 2 diabetes at younger ages and at lower body weights than many other populations. The staircase is walked over decades. A person who steps onto it at 35 rather than 55 simply has twenty more years in which to move down it.\
+
+**The road runs both ways**\
+Here is the hopeful part, and it is genuinely hopeful. Much of this staircase can be climbed back up. Fat can leave the liver, inflammation can settle, and even scarring can partly heal once the injury stops.\
+
+The clearest evidence comes from a 2015 study that followed 293 people with MASH through a year of lifestyle changes, with biopsies before and after (Vilar-Gomez et al., 2015). Among those who lost at least 10% of their body weight, MASH disappeared in 90% and fibrosis improved in 45%. Even more modest weight loss brought real benefits. The honest caveats: most people in that study were overweight, it was carried out at a single centre, and the evidence for people who are lean to begin with is much thinner. Reversal deserves a full post of its own, and it will get one.\
+
+**What this means for you**\
+If you, or someone in your family, has been told they have fatty liver, the most useful follow-up question is not "how much fat?" but "is there any scarring, and how would we know?"\
+
+The first step is often surprisingly simple. A score called FIB-4 can be calculated from your age and three routine blood results (two liver enzymes, called AST and ALT, and your platelet count), which many people already have from a general health check. A low score makes advanced scarring unlikely. A higher score suggests the next step, usually a FibroScan, a painless scan that measures how stiff the liver is. European guidelines recommend exactly this two-step approach for people with MASLD, especially those with type 2 diabetes or several metabolic risk factors (EASL, EASD and EASO, 2024). FIB-4 is less reliable in people under 35, so younger patients may need a different approach. I will walk through all of these tests properly in a later post.\
+
+That report in the drawer is not a verdict. It is an invitation to ask one more question. In the next post, we will step inside the turning point of this whole story, MASH, to see what is happening in an inflamed liver and what treatments are finally starting to arrive.\
+
+As always, if you have questions, or your own family's experience of a "Grade 1" report, I would love to read them in the comments below.\
+
+---
+
+**References**\
+<p style="font-size: 0.8em; color: #888; line-height: 1.5;"><a href="https://pubmed.ncbi.nlm.nih.gov/24768810/">Singh et al., <em>Clin Gastroenterol Hepatol</em> 2015</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25477264/">McPherson et al., <em>J Hepatol</em> 2015</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28130788/">Dulai et al., <em>Hepatology</em> 2017</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10792524/">Ng et al., <em>Clin Gastroenterol Hepatol</em> 2023</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37364790/">Rinella et al., <em>J Hepatol</em> 2023</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11474187/">Vitellius et al., <em>JHEP Rep</em> 2024</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38521116/">Younossi et al., <em>Clin Gastroenterol Hepatol</em> 2024</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38851997/">EASL, EASD and EASO guidelines, <em>J Hepatol</em> 2024</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25865049/">Vilar-Gomez et al., <em>Gastroenterology</em> 2015</a></p>
+
+:::
+
+<!-- Giscus Comment Box -->
+<div id="giscus-comments" style="margin-top: 2em;">
+  <script src="https://giscus.app/client.js"
+        data-repo="tumorscholar/tumorscholar.github.io"
+        data-repo-id="R_kgDOOUGWOg"
+        data-category="General"
+        data-category-id="DIC_kwDOOUGWOs4CpdtL"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="noborder_light"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+</div>
