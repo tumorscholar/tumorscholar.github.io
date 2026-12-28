@@ -1,0 +1,117 @@
+---
+title: "When Fatty Liver Turns Dangerous: The Biology of MASH"
+date: "2026-12-28"
+author: ""
+categories: [MASLD & Liver Disease]
+image: blog_images/cover_mash_turning_point.png
+description: "MASH is the moment a fatty liver stops simply storing fat and starts getting hurt. Here is what happens inside the liver cell, why some fats are more dangerous than others, and how the body's own repair system ends up laying down scars."
+format:
+  html:
+    toc: true
+    number-sections: false
+    css: ../styles/blog_styles.css
+---
+
+::: justify-text
+**Hello everyone!**\
+Welcome to my blog 🎉\
+Today, in my last post of 2026, I want to take you inside the liver cell to see what happens at the turning point of fatty liver disease, the stage called MASH.\
+
+*MASH is the moment a fatty liver stops simply storing fat and starts getting hurt, and the story of how that happens is one of the most fascinating in biology.*\
+
+In my last post, I described fatty liver disease as a staircase with five steps: fat, inflammation, scarring, cirrhosis and cancer. Most people stand on the top step for life. But the second step is the one that matters most, because it is where the damage begins. Below it, the liver is not just carrying extra fat. It is being injured, and it is trying to repair itself, over and over again.\
+
+That second step has a name, MASH (metabolic dysfunction-associated steatohepatitis). Today, rather than talking about statistics, I want to do what I love most as a scientist: follow the biology, one step at a time, from a single fat droplet to the first strand of scar tissue.\
+
+**What MASH looks like under the microscope**\
+Every case of MASH begins as MASLD (metabolic dysfunction-associated steatotic liver disease), with fat droplets building up inside liver cells, which are called hepatocytes. What turns MASLD into MASH is injury. When a pathologist looks at a liver biopsy, they look for two features on top of the fat. The first is *ballooning*: liver cells that have swollen up, turned pale and lost their normal shape. These are cells in serious trouble. The second is *lobular inflammation*: small clusters of immune cells scattered through the liver tissue.\
+
+Fat, ballooned cells and immune cells together make the diagnosis. To understand why some fatty livers get there and others never do, we need to go back to where the fat comes from in the first place.\
+
+**Where does all that fat come from?**\
+It is natural to assume that the fat in a fatty liver comes straight from fatty food. The biology is more surprising. In a careful study, researchers gave nine people with fatty liver harmless labelled tracers, so they could follow fat molecules from their source into the liver. About 59% of the fat in the liver had come from fat that was already stored in the body's fat tissue, released into the blood and carried to the liver. About 26% had been made from scratch inside the liver itself, a process called *de novo lipogenesis*, meaning "making new fat". Only about 15% came directly from the diet.\
+
+Think of the liver as a warehouse with three delivery routes. The biggest lorry comes from the body's fat stores. A second lorry is the liver's own factory, turning sugars into fat on site. Diet is only the smallest van. This was a small study, but its picture has held up, and it changes how we think about the disease.\
+
+Why would fat tissue send so much fat to the liver? When fat tissue becomes resistant to the hormone insulin, it can no longer hold on to its stored fat properly, and fatty acids leak out into the blood. The liver's own fat factory, meanwhile, is pushed hard by sugars, and fructose in particular is converted to fat in liver cells with very little brake on the process. You may remember fructose from my bonus post on sugar. So a fatty liver is not only a liver problem. It is a sign that the whole body's fuel handling has gone wrong.\
+
+**Not all fat is equal: the idea of lipotoxicity**\
+Here is one of the most important ideas in this field, and one that surprised scientists when it first emerged. The fat droplets you see in a fatty liver are mostly made of *triglycerides*, a neutral and fairly inert form of fat. Triglycerides are generally thought to be the liver's way of protecting itself, by packing away fatty acids in a safe storage form.\
+
+The real danger seems to come from other fat molecules that build up when the liver cannot store or burn everything it receives. Candidates include saturated fatty acids, diacylglycerols, ceramides and some forms of cholesterol. We call this harm *lipotoxicity*, literally "fat poisoning". I should be honest that the exact culprits are still being worked out.\
+
+A striking experiment in mice made this point clearly. When researchers blocked an enzyme that liver cells use to make triglycerides, the livers became less fatty, exactly as you might hope. But the mice actually did worse: free fatty acids built up, oxidative damage rose, and there was more inflammation and more scarring. Mice are not people, but the lesson is powerful. Storing fat as triglyceride is like sealing cooking oil in jars. The jars take up space, but it is the oil that spills out that causes the damage.\
+
+**A liver cell under stress**\
+What do these toxic fats actually do to a liver cell? Several things at once. One of the first places to feel the strain is the *endoplasmic reticulum*, the cell's folding factory, where new proteins are shaped before they go to work. When it is overloaded, unfolded proteins pile up, and the cell switches on an emergency programme called the *unfolded protein response*. If the stress goes on too long, that same programme can push the cell towards death.\
+
+At the same time, the cell produces more *reactive oxygen species*, unstable molecules that damage proteins, fats and DNA. The mitochondria, the cell's power stations, struggle too in some people, although scientists still debate whether this is a cause of MASH or a consequence of it. The ballooned cells a pathologist sees under the microscope are the visible result of all this strain.\
+
+<figure style="width: 90%; max-width: 900px; margin: 2em auto; display: block; text-align: center;">
+  <img src="blog_images/mash_biology.png" alt="A diagram of how MASH develops: fat flows into a liver cell from fat tissue, the liver's own fat production and the diet; toxic fats stress the cell; the stressed cell sends danger signals; immune cells respond; and stellate cells begin to lay down scar tissue" style="width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,0.12);">
+  <figcaption style="font-size: 0.85em; text-align: center; margin-top: 0.6em; color: #888; font-family: 'Source Sans 3', sans-serif;">
+    How a fatty liver becomes an injured liver. Fat arrives from three sources, toxic fats stress the liver cell, the cell raises the alarm, immune cells respond, and stellate cells begin to lay down scar tissue.<br>
+    <em>Image created using Google Gemini</em>
+  </figcaption>
+</figure>\
+
+**Raising the alarm**\
+A stressed or dying liver cell does not suffer quietly. It releases molecules that act as alarm signals, which immunologists call *danger signals*. Some saturated fatty acids can themselves act as danger signals. Inside the cell, these signals switch on a molecular alarm system called the *inflammasome*, which produces powerful inflammatory messengers, such as interleukin-1 beta and interleukin-18, and can drive the cell to die.\
+
+The liver also sits directly downstream of the gut, receiving blood straight from the intestines. Fragments of gut bacteria that reach the liver can add their own alarm signals to the mix. The gut and liver connection deserves a post of its own, and it will get one later in this series.\
+
+**The immune system arrives**\
+The first responders are the liver's resident immune cells, called *Kupffer cells*. These are a type of macrophage that live in the liver's blood vessels, quietly cleaning up debris and bacteria. When they sense the alarm, they become activated and release inflammatory messengers of their own. These messengers call in reinforcements from the blood, including neutrophils and several kinds of T cells.\
+
+This is the part of the story closest to my heart, because it is what I study in the lab. The immune system is meant to protect the liver. But when the injury never stops, the clean-up crew becomes part of the problem, keeping the inflammation going long after it should have settled. My own work asks how T cells in particular cross that line, from protecting the liver to damaging it. I will save the details for a future post, but the key idea is simple: in MASH, the body's own defence and repair systems start working against it.\
+
+**From inflammation to scars**\
+The final player in today's story is a cell most people have never heard of: the *hepatic stellate cell*. In a healthy liver, stellate cells sit quietly between liver cells and the blood vessels, storing vitamin A. But when they receive signals from stressed liver cells and activated Kupffer cells, they transform into a different kind of cell, called a *myofibroblast*, whose job is to make scar tissue. Activated stellate cells produce collagen and other scar proteins faster than the liver can break them down.\
+
+Imagine a road crew that rushes to fill every new pothole with concrete. After one pothole, that is helpful. But if new potholes keep appearing every day, the road slowly becomes a patchwork of concrete, and it no longer works as a road. That is fibrosis. And as we saw last time, people with MASH move down the scarring scale roughly twice as fast as people with fat alone, about one stage every seven years instead of every fourteen.\
+
+**Not one hit, but many**\
+Scientists once described fatty liver disease with a simple "two-hit" model: first the fat, then a second blow that triggers inflammation. That model has now been replaced by a richer picture, often called the *multiple parallel hits* idea. Many insults arrive at once, from the fat tissue, from the gut, from the diet and from our genes, and they act together. Interestingly, in some people inflammation may even come before the fat builds up.\
+
+This explains one of the most puzzling features of the disease: why two people with the same amount of liver fat can have completely different outcomes. Their livers are not simply carrying different amounts of fat. They are receiving different combinations of hits, and responding to them differently. Genes play a part here too. One well-known variant, in a gene called PNPLA3, appears to act directly on stellate cells and push them towards making scar tissue. I will come back to genes when we explore why slim people get fatty liver.\
+
+**A brief word on medicines**\
+Because scientists now understand these steps better, the first medicines for MASH were finally approved in 2024 and 2025, after decades of failed attempts. Each works on a different part of the story I have described today, from helping the liver burn its stored fat to improving how the whole body handles fuel. They are approved only for people with MASH and moderate or advanced scarring, and their long-term benefits are still being studied. I will give them a post of their own later in the series.\
+
+**What this means for you**\
+The biology tells us something practical. The root of MASH is a liver receiving more fuel than it can safely store or burn. That is why the most powerful treatment we have is still the least glamorous one: reducing that flow, through steady changes to diet, activity and weight. In one large study, people with MASH who lost at least 10% of their body weight through lifestyle change saw their MASH disappear in nine out of ten cases. Cutting back on sugary drinks also eases the pressure on the liver's own fat factory.\
+
+The biology also explains why you cannot tell from the outside, or from an ultrasound alone, what is happening inside your liver. Stress, alarm signals and immune cells are invisible to the scans most people get. The only way to confirm MASH for certain today is a liver biopsy, and in practice doctors focus on the consequence that matters most, scarring, which can be estimated with simple blood scores and liver stiffness scans. So the question to ask, if you have been told you have fatty liver, remains the same: is there any scarring?\
+
+**Looking back, and looking ahead**\
+This post brings 2026 to a close, and with it the foundations of this series. Over the last few months, we have looked at what the liver does and why it stays silent, why fatty liver disease changed its name, how many people live with it, the staircase from fat to cirrhosis, and now the biology of the turning point. If you have read along, shared a post with your family or asked a question in the comments, thank you. Writing for you has been one of the real joys of my year.\
+
+In the new year, we begin the heart of this series: why so many people who are slim, and look perfectly healthy, are living with a fatty liver they know nothing about. It is the question that drew me to this work in the first place, and I cannot wait to share it with you.\
+
+As always, if you have questions, especially about the biology, I would love to read them in the comments below. Wishing you and your families a happy, healthy new year.\
+
+---
+
+**Further reading**\
+<p style="font-size: 0.8em; color: #888; line-height: 1.5;"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6553468/">Friedman et al., <em>Nat Med</em> 2018</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1087172/">Donnelly et al., <em>J Clin Invest</em> 2005</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17476695/">Yamaguchi et al., <em>Hepatology</em> 2007</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/21038418/">Tilg and Moschen, <em>Hepatology</em> 2010</a></p>
+
+:::
+
+<!-- Giscus Comment Box -->
+<div id="giscus-comments" style="margin-top: 2em;">
+  <script src="https://giscus.app/client.js"
+        data-repo="tumorscholar/tumorscholar.github.io"
+        data-repo-id="R_kgDOOUGWOg"
+        data-category="General"
+        data-category-id="DIC_kwDOOUGWOs4CpdtL"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="noborder_light"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+</div>
